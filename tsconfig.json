@@ -1,0 +1,39 @@
+{
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "ESNext",
+        "lib": ["ES2022", "DOM", "DOM.Iterable"],
+        "allowJs": true,
+        "skipLibCheck": true,
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+        "strict": true,
+        "forceConsistentCasingInFileNames": true,
+        "moduleResolution": "node",
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        "noEmit": true,
+        "jsx": "react-jsx",
+        "declaration": true,
+        "outDir": "dist",
+        "baseUrl": ".",
+        "paths": {
+            "@api/*": ["./node_modules/@types/vencord/api/*"],
+            "@utils/*": ["./node_modules/@types/vencord/utils/*"],
+            "@webpack/*": ["./node_modules/@types/vencord/webpack/*"]
+        },
+        "typeRoots": [
+            "./node_modules/@types",
+            "./types.d.ts"
+        ]
+    },
+    "include": [
+        "**/*.ts",
+        "**/*.tsx",
+        "types.d.ts"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist"
+    ]
+}

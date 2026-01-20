@@ -1,0 +1,26 @@
+{
+    "name": "vencord-currency-converter",
+    "version": "1.0.0",
+    "description": "A Vencord plugin that converts currencies in Discord messages",
+    "main": "index.ts",
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsc --watch"
+    },
+    "keywords": [
+        "vencord",
+        "discord",
+        "plugin",
+        "currency",
+        "converter"
+    ],
+    "author": "Your Name",
+    "license": "GPL-3.0-or-later",
+    "devDependencies": {
+        "@types/react": "^18.0.0",
+        "typescript": "^5.0.0"
+    },
+    "peerDependencies": {
+        "react": "^18.0.0"
+    }
+}
